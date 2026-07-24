@@ -1,1 +1,2 @@
-printf("siuuuuu")
+print("siuuuuu")
+print("TE cse&aiml")
